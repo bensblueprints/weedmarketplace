@@ -1,0 +1,1 @@
+{"id":"/assets/index-xfwjntcn.js","path":"/assets/index-xfwjntcn.js","sha":"b3c03d59336f0bb1c42d92c065ae74927b2be3d0","mime_type":"application/javascript","size":81655,"site_id":"1cc7719a-7c5f-4823-9b79-7e18877ce27a","deploy_id":"681845d4c9fe8ad2b9dd87d7"}

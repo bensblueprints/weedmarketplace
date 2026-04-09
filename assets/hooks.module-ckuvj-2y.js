@@ -1,0 +1,1 @@
+{"id":"/assets/hooks.module-ckuvj-2y.js","path":"/assets/hooks.module-ckuvj-2y.js","sha":"6edd54e65c9fda9af4bc300f76bb1dd75b990650","mime_type":"application/javascript","size":15475,"site_id":"1cc7719a-7c5f-4823-9b79-7e18877ce27a","deploy_id":"681845d4c9fe8ad2b9dd87d7"}

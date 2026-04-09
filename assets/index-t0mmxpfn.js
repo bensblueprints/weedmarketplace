@@ -1,0 +1,1 @@
+{"id":"/assets/index-t0mmxpfn.js","path":"/assets/index-t0mmxpfn.js","sha":"518e1c44ff9f080a1612bd1bc53540be43554e01","mime_type":"application/javascript","size":192854,"site_id":"1cc7719a-7c5f-4823-9b79-7e18877ce27a","deploy_id":"681845d4c9fe8ad2b9dd87d7"}

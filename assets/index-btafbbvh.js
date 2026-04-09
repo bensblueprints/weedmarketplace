@@ -1,0 +1,1 @@
+{"id":"/assets/index-btafbbvh.js","path":"/assets/index-btafbbvh.js","sha":"419d65e69f97873e5cb79c14590f58acc636f099","mime_type":"application/javascript","size":1724073,"site_id":"1cc7719a-7c5f-4823-9b79-7e18877ce27a","deploy_id":"681845d4c9fe8ad2b9dd87d7"}

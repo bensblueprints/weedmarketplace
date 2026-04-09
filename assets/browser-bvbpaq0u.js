@@ -1,0 +1,1 @@
+{"id":"/assets/browser-bvbpaq0u.js","path":"/assets/browser-bvbpaq0u.js","sha":"17906bd4ec3e0cef7520f2dff392850119096b84","mime_type":"application/javascript","size":295,"site_id":"1cc7719a-7c5f-4823-9b79-7e18877ce27a","deploy_id":"681845d4c9fe8ad2b9dd87d7"}

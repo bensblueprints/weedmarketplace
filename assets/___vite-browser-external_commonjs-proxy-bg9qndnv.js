@@ -1,0 +1,1 @@
+{"id":"/assets/___vite-browser-external_commonjs-proxy-bg9qndnv.js","path":"/assets/___vite-browser-external_commonjs-proxy-bg9qndnv.js","sha":"0ba6d01b26d3aa341bd3be5a9a65ca4a673b2f58","mime_type":"application/javascript","size":177,"site_id":"1cc7719a-7c5f-4823-9b79-7e18877ce27a","deploy_id":"681845d4c9fe8ad2b9dd87d7"}

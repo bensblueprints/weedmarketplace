@@ -1,0 +1,1 @@
+{"id":"/assets/json-co2zq3lf.js","path":"/assets/json-co2zq3lf.js","sha":"b67191f023c0e4942bfc367835e4b2d30d21d6c5","mime_type":"application/javascript","size":21657,"site_id":"1cc7719a-7c5f-4823-9b79-7e18877ce27a","deploy_id":"681845d4c9fe8ad2b9dd87d7"}

@@ -1,0 +1,1 @@
+{"id":"/assets/index-xrs2ud0t.js","path":"/assets/index-xrs2ud0t.js","sha":"3fbceb60711a8e3738bb6e657d0a89b8305e7718","mime_type":"application/javascript","size":364524,"site_id":"1cc7719a-7c5f-4823-9b79-7e18877ce27a","deploy_id":"681845d4c9fe8ad2b9dd87d7"}

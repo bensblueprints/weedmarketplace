@@ -1,0 +1,1 @@
+{"id":"/assets/index.es-d_61je0m.js","path":"/assets/index.es-d_61je0m.js","sha":"f3addce8457fc80875772cec339b14fea600fd9a","mime_type":"application/javascript","size":985205,"site_id":"1cc7719a-7c5f-4823-9b79-7e18877ce27a","deploy_id":"681845d4c9fe8ad2b9dd87d7"}
